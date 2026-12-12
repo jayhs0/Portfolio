@@ -306,6 +306,7 @@ html{
 }
 
 .project-img {
+  list-style: none;
   width: 100%;
   aspect-ratio: 16 / 10;
   object-fit: cover;
